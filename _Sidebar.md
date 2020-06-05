@@ -1,9 +1,9 @@
 # Solutions
- - [XML External Entity (XXE) Processing](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-(XXE)-Processing)
+ - [XML External Entity Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-Injection-(XXE))
 
 
 ## Helping!
- - [Contributing to WebGoat](https://github.com/WebGoat/WebGoat/wiki/Contributing-to-WebGoat)
 
 
-## [FAQ](https://github.com/WebGoat/WebGoat/wiki/FAQ)
+
+## [FAQ](https://github.com/snoopysecurity/dvws-node/wiki/FAQ)
