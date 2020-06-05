@@ -1,4 +1,4 @@
-# olutions
+# Solutions
  - [XML External Entity (XXE) Processing](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-(XXE)-Processing)
 
 
