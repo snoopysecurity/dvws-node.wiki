@@ -1,5 +1,5 @@
-# Vulnerabilities Solutions
- - [XXE](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-(XXE)-Processing)
+# olutions
+ - [XML External Entity (XXE) Processing](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-(XXE)-Processing)
 
 
 ## Helping!
