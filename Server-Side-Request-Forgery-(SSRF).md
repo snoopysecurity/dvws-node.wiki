@@ -9,7 +9,7 @@ Server-Side Request Forgery (SSRF) is a vulnerability in which it is possible fo
 
 ### Details
 
-During testing, certain APIs or RPC services might provide the function of obtaining data from other API/application it form for a HTTP request parameter, and does not filter and limit the target address. In these cases, it might be possible to leverage the API to perform actions such as port scanning.
+Certain APIs or RPC services might provide the function of obtaining data from other API/application in form for a HTTP request parameter. In these cases, it might be possible to leverage the API to perform actions such as port scanning.
 
 An XML-RPC service is available within port 9090 of the dvws-node application. Within the dvws-node application, a hint regarding usage of this XML-RPC service is shown within the code comments of `http://dvws.local/error.html`. This information can also be found by brute forcing the `http://dvws.local:9090/xmlrpc` server directly. 
 
