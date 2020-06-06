@@ -3,3 +3,12 @@
 Damn Vulnerable Web Service is a vulnerable web service/API built with an application that can be used to learn about web services and API related vulnerabilities. 
 
 This wiki contains solutions to dvws-node.
+
+
+# Solutions
+ - [XML External Entity Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-Injection-(XXE))
+- [Server Side Request Forgery (SSRF)](https://github.com/snoopysecurity/dvws-node/wiki/Server-Side-Request-Forgery-(SSRF))
+- [Username Enumeration](https://github.com/snoopysecurity/dvws-node/wiki/User-Enumeration)
+- [NoSQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/NoSQL-Injection)
+- [Insecure Direct Object Reference](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-Direct-Object-Reference)
+- [Mass Assignment](https://github.com/snoopysecurity/dvws-node/wiki/Mass-Assignment)
