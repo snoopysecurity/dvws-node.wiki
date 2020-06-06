@@ -12,3 +12,6 @@ This wiki contains solutions to dvws-node.
 - [NoSQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/NoSQL-Injection)
 - [Insecure Direct Object Reference](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-Direct-Object-Reference)
 - [Mass Assignment](https://github.com/snoopysecurity/dvws-node/wiki/Mass-Assignment)
+- [Cross Site Scripting (XSS)](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Site-Scripting-(XSS))
+- [Hidden API Functionality Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Hidden-API-Functionality-Exposure)
+- [SQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/SQL-Injection)
