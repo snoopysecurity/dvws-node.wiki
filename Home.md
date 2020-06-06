@@ -4,6 +4,8 @@ Damn Vulnerable Web Service is a vulnerable web service/API built with an applic
 
 This wiki contains solutions to dvws-node.
 
+Note: This guide is currently work in progress.
+
 
 # Solutions
  - [XML External Entity Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-Injection-(XXE))
