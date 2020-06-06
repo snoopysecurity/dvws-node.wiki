@@ -4,6 +4,7 @@
 - [Username Enumeration](https://github.com/snoopysecurity/dvws-node/wiki/User-Enumeration)
 - [NoSQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/NoSQL-Injection)
 - [Insecure Direct Object Reference](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-Direct-Object-Reference)
+- [Mass Assignment](https://github.com/snoopysecurity/dvws-node/wiki/Mass-Assignment)
 
 
 ## FAQ
