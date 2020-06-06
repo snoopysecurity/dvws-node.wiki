@@ -5,3 +5,29 @@ SQL injection is a vulnerability which allows an attacker to modify queries that
 
 ### Details
 
+A blind SQL injection vulnerability exists within the passphrase generator area of the dvws application. 
+
+![sqli1](https://github.com/snoopysecurity/Public/raw/master/dvws/sqlinjection.png)
+
+The following API request is sent to get a passphrase
+
+```
+GET /api/v2/passphrase/foobar2 HTTP/1.1
+Host: dvws.local
+Accept: application/json, text/plain, */*
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiZm9vYmFyMiIsInBlcm1pc3Npb25zIjpbInVzZXI6cmVhZCIsInVzZXI6d3JpdGUiLCJ1c2VyOmFkbWluIl0sImlhdCI6MTU5MTQ1NTQ0NywiZXhwIjoxNTkxNjI4MjQ3LCJpc3MiOiJodHRwczovL2dpdGh1Yi5jb20vc25vb3B5c2VjdXJpdHkifQ.Ja26PD9TTtj3cpbMh--JJ0NDD-4r9gZUIEuat2jW6OQ
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4164.0 Safari/537.36 autochrome/red
+Referer: http://dvws.local/passphrasegen.html
+Accept-Encoding: gzip, deflate
+Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+Connection: close
+```
+An error can be observed when a single quote is inserted as part of the API URL.
+
+![sql2](https://github.com/snoopysecurity/Public/raw/master/dvws/sqlinjection1.png)
+
+
+SQL Injection can be further verified by inserting a SQL statement such as `' OR '1'='1` which results in the following response.
+
+![sqli3](https://github.com/snoopysecurity/Public/raw/master/dvws/sqlinjection3.png)
+
