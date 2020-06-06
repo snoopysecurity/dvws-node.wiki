@@ -6,8 +6,5 @@
 - [Insecure Direct Object Reference](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-Direct-Object-Reference)
 
 
-## Helping!
+## FAQ
 
-
-
-## [FAQ](https://github.com/snoopysecurity/dvws-node/wiki/FAQ)
