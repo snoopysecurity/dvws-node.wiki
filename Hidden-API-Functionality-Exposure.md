@@ -8,7 +8,7 @@ The swagger UI documentation of dvws-node can be seen by going to `http://dvws.l
 ![hiddenapiexp](https://github.com/snoopysecurity/Public/raw/master/dvws/apiexposure.png)
 
 
-Multiple API calls can be found by parsing this swagger endpoint which cannot be found by simply browsing the application. One example of such API call is the `/api/v2/passphrase` HTTP request.
+Multiple API calls can be found by parsing this swagger endpoint which cannot be found by simply browsing the application. One example of such API call is the `/api/v2/passphrase` HTTP request and the `dvwsuserservice` XML endpoint which is found in the admin area.
 
 ```
 POST /api/v2/passphrase HTTP/1.1
