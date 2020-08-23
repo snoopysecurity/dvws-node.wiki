@@ -11,6 +11,7 @@
 - [SQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/SQL-Injection)
 - [Information Disclosure](https://github.com/snoopysecurity/dvws-node/wiki/Information-Disclosure)
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
+- [Command Injection](https://github.com/snoopysecurity/dvws-node/wiki/Command-Injection)
 
 ## FAQ
 
