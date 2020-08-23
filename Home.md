@@ -8,7 +8,7 @@ Note: This guide is currently work in progress.
 
 
 # Solutions
- - [XML External Entity Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-Injection-(XXE))
+- [XML External Entity Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-External-Entity-Injection-(XXE))
 - [Server Side Request Forgery (SSRF)](https://github.com/snoopysecurity/dvws-node/wiki/Server-Side-Request-Forgery-(SSRF))
 - [Username Enumeration](https://github.com/snoopysecurity/dvws-node/wiki/User-Enumeration)
 - [NoSQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/NoSQL-Injection)
@@ -17,3 +17,5 @@ Note: This guide is currently work in progress.
 - [Cross Site Scripting (XSS)](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Site-Scripting-(XSS))
 - [Hidden API Functionality Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Hidden-API-Functionality-Exposure)
 - [SQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/SQL-Injection)
+- [Information Disclosure](https://github.com/snoopysecurity/dvws-node/wiki/Information-Disclosure)
+- [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
