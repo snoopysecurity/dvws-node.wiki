@@ -37,3 +37,7 @@ Connection: close
 ```
 
 Arbitrary commands can be injected into this request. E.g. `/api/v2/sysinfo/uname;ls`
+
+
+### References
+* https://community.sonarsource.com/t/apache-kylin-3-0-1-command-injection-vulnerability/25706
