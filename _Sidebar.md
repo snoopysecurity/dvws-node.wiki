@@ -10,7 +10,7 @@
 - [Hidden API Functionality Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Hidden-API-Functionality-Exposure)
 - [SQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/SQL-Injection)
 - [Information Disclosure](https://github.com/snoopysecurity/dvws-node/wiki/Information-Disclosure)
-
+- [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
 
 ## FAQ
 
