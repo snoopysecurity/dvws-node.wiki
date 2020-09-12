@@ -20,3 +20,4 @@ Note: This guide is currently work in progress.
 - [Information Disclosure](https://github.com/snoopysecurity/dvws-node/wiki/Information-Disclosure)
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
 - [Command Injection](https://github.com/snoopysecurity/dvws-node/wiki/Command-Injection)
+- [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
