@@ -13,6 +13,7 @@
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
 - [Command Injection](https://github.com/snoopysecurity/dvws-node/wiki/Command-Injection)
 - [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
+- [JSON Hijacking](https://github.com/snoopysecurity/dvws-node/wiki/JSON-Hijacking)
 
 ## FAQ
 
