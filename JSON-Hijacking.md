@@ -14,7 +14,7 @@ Within the `http://dvws.local/passphrasegen.html`, area, a request is made to ge
 ![JSONHijack](https://github.com/snoopysecurity/Public/blob/master/dvws/json-hijacking1.png)
 
 It is possible to steal this information due to the following reason:
-* Data is returned with the Content Type being `Content-Type: application/json`
+* Data is returned with the Content Type being `Content-Type: application/json` (No charset specified)
 * Data is returned inside `[]` array
 * No authentication is needed to make the above request (Access Control Issue)
 
