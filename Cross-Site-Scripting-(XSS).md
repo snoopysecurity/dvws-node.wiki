@@ -5,6 +5,8 @@ Cross-Site Scripting (XSS) attacks occur where it is possible to inject maliciou
 
 ## Details
 
+### XML Cross-Site Scripting (XSS)
+
 Within the DVWS Admin User Search area, a XSS vulnerability exists. It is possible to send HTML encoded JavaScript such as `&lt;script&gt;alert(1)&lt;/script&gt;` which is sent as the following request.
 
 ```
@@ -55,3 +57,19 @@ Connection: close
 The `username` element value is then parsed by the client side JavaScript which results in XSS. 
 
 ![xmlxss](https://github.com/snoopysecurity/Public/blob/master/dvws/xmlxss.png)
+
+
+### Content Type Cross-Site Scripting (XSS)
+
+An XSS vulnerability exists within the login area of DVWS. When registering a user, the following request is sent to the backend API.
+
+![content-type-xss-1](https://github.com/snoopysecurity/Public/blob/master/dvws/content-type-xss2.png)
+
+If the same username already exists, a response such as the above is sent back to the client. In this instance, `Content-Type: text/plain` is used and HTML characters are not encoded.
+
+![content-type-xss-2](https://github.com/snoopysecurity/Public/blob/master/dvws/content-type-xss.png)
+
+### References
+
+* https://www.denimgroup.com/resources/blog/2019/05/mime-sniffing-in-browsers-and-the-security-implications/
+* https://www.komodosec.com/post/mime-sniffing-xss
