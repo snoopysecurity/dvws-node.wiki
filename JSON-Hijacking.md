@@ -19,7 +19,8 @@ It is possible to steal this information due to the following reason:
 * No authentication is needed to make the above request (Access Control Issue)
 
 
-* Note: JSON Hijacking has been remediated in most modern browsers
+
+**Note:** JSON Hijacking has been remediated in most modern browsers
 
 ### References
 
