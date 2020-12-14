@@ -81,25 +81,14 @@ If the same username already exists, a response such as the above is sent back t
 It is possible to upload an XML file with XHTML to execute JavaScript
 
 ```
-<html>
-	<head></head>
-	<body>
-		<something:script xmlns:something="http://www.w3.org/1999/xhtml">alert(1)</something:script>
-		<a:script xmlns:a="http://www.w3.org/1999/xhtml">alert(2)</a:script>
-		<info>
-		  <name>
-		    <value><![CDATA[<script>confirm(document.domain)</script>]]></value>
-		  </name>
-		    <description>
-		      <value>Hello</value>
-		    </description>
-		    <url>
-		      <value>http://google.com</value>
-		    </url>
-		</info>
-	</body>
-</html>
+<?xml version="1.0" encoding="UTF-8"?>
+<xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<xhtml:script>
+    alert(1)
+    </xhtml:script>
+</xhtml:html>
 ```
+More examples of this can be found here: https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/XSS%20Injection/Files/xss.xml
 
 ![xss-1](https://github.com/snoopysecurity/Public/blob/master/dvws/cxss-xml1.png)
 
