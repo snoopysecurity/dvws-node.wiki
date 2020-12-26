@@ -15,6 +15,7 @@
 - [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
 - [JSON Hijacking](https://github.com/snoopysecurity/dvws-node/wiki/JSON-Hijacking)
 - [XPath Injection](https://github.com/snoopysecurity/dvws-node/wiki/XPath-Injection)
+- [Cross Origin Resource-Sharing Misonfiguration](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Origin-Resource-Sharing-Misonfiguration)
 
 ## FAQ
 
