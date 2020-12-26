@@ -43,3 +43,4 @@ The logic of this query can be changed using a payload such as `0.0.1' or 1=1 or
 ### References
 
 * https://medium.com/@shatabda/security-xpath-injection-what-how-3162a0d4033b
+* https://book.hacktricks.xyz/pentesting-web/xpath-injection
