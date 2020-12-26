@@ -22,3 +22,4 @@ Note: This guide is currently work in progress.
 - [Command Injection](https://github.com/snoopysecurity/dvws-node/wiki/Command-Injection)
 - [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
 - [JSON Hijacking](https://github.com/snoopysecurity/dvws-node/wiki/JSON-Hijacking)
+- [XPath Injection](https://github.com/snoopysecurity/dvws-node/wiki/XPath-Injection)
