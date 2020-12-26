@@ -24,3 +24,9 @@ Note: This guide is currently work in progress.
 - [JSON Hijacking](https://github.com/snoopysecurity/dvws-node/wiki/JSON-Hijacking)
 - [XPath Injection](https://github.com/snoopysecurity/dvws-node/wiki/XPath-Injection)
 - [Cross Origin Resource-Sharing Misonfiguration](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Origin-Resource-Sharing-Misonfiguration)
+
+### ToDo
+* JSON Web Token (JWT) Secret Key Brute Force
+* Cross-Site Request Forgery (CSRF)
+* Horizontal Access Control Issues
+* Vertical Access Control Issues
