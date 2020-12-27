@@ -112,3 +112,6 @@ This token can now be used access the admin area.
 
 
 ![jwt4](https://github.com/snoopysecurity/Public/blob/master/dvws/jwt4.png)
+
+### References
+* https://notsosecure.com/crafting-way-json-web-tokens/
