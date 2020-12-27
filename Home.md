@@ -25,8 +25,9 @@ Note: This guide is currently work in progress.
 - [XPath Injection](https://github.com/snoopysecurity/dvws-node/wiki/XPath-Injection)
 - [Cross Origin Resource-Sharing Misonfiguration](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Origin-Resource-Sharing-Misonfiguration)
 - [JWT Secret Key Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/JWT-Secret-Key-Brute-Force)
+- [Vertical Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Vertical-Access-Control)
+- [Horizontal Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Horizontal-Access-Control)
+
 
 ### ToDo
 * Cross-Site Request Forgery (CSRF)
-* Horizontal Access Control Issues
-* Vertical Access Control Issues
