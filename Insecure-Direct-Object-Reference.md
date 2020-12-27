@@ -2,7 +2,7 @@
 
 Insecure Direct Object Reference (IDOR) occurs when a application exposes a reference to an internal implementation object. By leveraging this behaviour, it is possible to reveal and understand the real identifier and format/pattern used of the element in the by application storage mechanism.This could be leveraged with other access control issues to to access data for other users of the application by enumerating the identifier.
 
-### Details
+### Details (Vertical escalation of privilege)
 
 After registering and logging in to the DVWS application frontend (`http://dvws.local/`), it is possible to access the notes area. The notes area allows a user to create a note. A note can be created here with specific states `['note', 'reminder', 'list', 'secret', 'public'],` A note any state other than `public` should not be accessible by other users.
 
