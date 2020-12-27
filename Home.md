@@ -28,6 +28,3 @@ Note: This guide is currently work in progress.
 - [Vertical Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Vertical-Access-Control)
 - [Horizontal Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Horizontal-Access-Control)
 
-
-### ToDo
-* Cross-Site Request Forgery (CSRF)
