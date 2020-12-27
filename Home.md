@@ -27,7 +27,6 @@ Note: This guide is currently work in progress.
 - [JWT Secret Key Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/JWT-Secret-Key-Brute-Force)
 
 ### ToDo
-* JSON Web Token (JWT) Secret Key Brute Force
 * Cross-Site Request Forgery (CSRF)
 * Horizontal Access Control Issues
 * Vertical Access Control Issues
