@@ -17,6 +17,7 @@
 - [XPath Injection](https://github.com/snoopysecurity/dvws-node/wiki/XPath-Injection)
 - [Cross Origin Resource-Sharing Misonfiguration](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Origin-Resource-Sharing-Misonfiguration)
 - [JWT Secret Key Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/JWT-Secret-Key-Brute-Force)
+- [Vertical Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Vertical-Access-Control)
 
 ## FAQ
 
