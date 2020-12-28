@@ -1,6 +1,6 @@
 ### Introduction
 
-Horizontal escalation of privilege is possible (one user can view/modify information of another user). Vertical escalation of privilege is possible if the user-controlled key is actually a flag that indicates administrator status, allowing the attacker to gain administrative access.
+Vertical escalation of privilege is possible if the user-controlled key is actually a flag that indicates administrator status, allowing the attacker to gain administrative access.
 
 
 ### Details
