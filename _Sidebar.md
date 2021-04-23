@@ -19,6 +19,7 @@
 - [JWT Secret Key Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/JWT-Secret-Key-Brute-Force)
 - [Vertical Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Vertical-Access-Control)
 - [Horizontal Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Horizontal-Access-Control)
+- [Open Redirect](https://github.com/snoopysecurity/dvws-node/wiki/Open-Redirect)
 
 ## FAQ
 
