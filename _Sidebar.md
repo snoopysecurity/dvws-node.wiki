@@ -20,6 +20,7 @@
 - [Vertical Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Vertical-Access-Control)
 - [Horizontal Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Horizontal-Access-Control)
 - [Open Redirect](https://github.com/snoopysecurity/dvws-node/wiki/Open-Redirect)
+- [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
 
 ## FAQ
 
