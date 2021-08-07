@@ -10,36 +10,34 @@ Multiple areas within dvws-node allows enumeration of usernames.
 1. Login API
 
 ```
-POST /api/v2/login HTTP/1.1
+POST /api/v2/users HTTP/1.1
 Host: dvws.local
-Content-Length: 28
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:88.0) Gecko/20100101 Firefox/88.0
 Accept: application/json, text/plain, */*
-User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4164.0 Safari/537.36 autochrome/red
-Content-Type: application/x-www-form-urlencoded
-Origin: http://dvws.local
-Referer: http://dvws.local/
+Accept-Language: en-GB,en;q=0.5
 Accept-Encoding: gzip, deflate
-Accept-Language: en-GB,en-US;q=0.9,en;q=0.8
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 30
+Origin: http://target.local
 Connection: close
+Referer: http://target.local/
 
-username=foobar&password=XXX
+username=test&password=testsss
 ```
 
 ```
-HTTP/1.1 401 Unauthorized
+HTTP/1.1 409 Conflict
 X-Powered-By: Express
-Access-Control-Allow-Origin: http://dvws.local
+Access-Control-Allow-Origin: http://target.local
 Vary: Origin
 Access-Control-Allow-Credentials: true
 Cache-Control: no-store, no-cache, must-revalidate, private
-Authorization: Bearer undefined
-Content-Type: application/json; charset=utf-8
-Content-Length: 45
-ETag: W/"2d-8dkTbWff7MMX0+KzpMkboHE3QBA"
-Date: Fri, 05 Jun 2020 23:52:50 GMT
+Content-Type: text/plain
+Date: Sat, 07 Aug 2021 22:36:00 GMT
 Connection: close
+Content-Length: 24
 
-{"status":401,"error":"Authentication error"}
+User test already exists
 ```
 
 2. XML-RPC Service
