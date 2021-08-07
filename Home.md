@@ -29,3 +29,4 @@ Note: This guide is currently work in progress.
 - [Horizontal Access Control](https://github.com/snoopysecurity/dvws-node/wiki/Horizontal-Access-Control)
 - [Open Redirect](https://github.com/snoopysecurity/dvws-node/wiki/Open-Redirect)
 - [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
+- [Unsafe Deserialization](https://github.com/snoopysecurity/dvws-node/wiki/Unsafe-Deserialization)
