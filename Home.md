@@ -18,9 +18,7 @@ Note: This guide is currently work in progress.
 - [Hidden API Functionality Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Hidden-API-Functionality-Exposure)
 - [SQL Injection](https://github.com/snoopysecurity/dvws-node/wiki/SQL-Injection)
 - [Information Disclosure](https://github.com/snoopysecurity/dvws-node/wiki/Information-Disclosure)
-- [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
 - [Command Injection](https://github.com/snoopysecurity/dvws-node/wiki/Command-Injection)
-- [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
 - [JSON Hijacking](https://github.com/snoopysecurity/dvws-node/wiki/JSON-Hijacking)
 - [XPath Injection](https://github.com/snoopysecurity/dvws-node/wiki/XPath-Injection)
 - [Cross Origin Resource-Sharing Misonfiguration](https://github.com/snoopysecurity/dvws-node/wiki/Cross-Origin-Resource-Sharing-Misonfiguration)
@@ -30,3 +28,7 @@ Note: This guide is currently work in progress.
 - [Open Redirect](https://github.com/snoopysecurity/dvws-node/wiki/Open-Redirect)
 - [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
 - [Unsafe Deserialization](https://github.com/snoopysecurity/dvws-node/wiki/Unsafe-Deserialization)
+
+## JavaScript Security
+- [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
+- [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
