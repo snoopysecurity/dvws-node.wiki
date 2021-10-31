@@ -28,6 +28,8 @@ Note: This guide is currently work in progress.
 - [Open Redirect](https://github.com/snoopysecurity/dvws-node/wiki/Open-Redirect)
 - [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
 - [Unsafe Deserialization](https://github.com/snoopysecurity/dvws-node/wiki/Unsafe-Deserialization)
+- [Sensitive Data Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Sensitive-Data-Exposure)
+
 
 ## JavaScript Security
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
