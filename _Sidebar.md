@@ -23,6 +23,7 @@
 - [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
 - [Unsafe Deserialization](https://github.com/snoopysecurity/dvws-node/wiki/Unsafe-Deserialization)
 - [Sensitive Data Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Sensitive-Data-Exposure)
+
 ## FAQ
 
 [Questions](https://github.com/snoopysecurity/dvws-node#any-questions)
