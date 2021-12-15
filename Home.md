@@ -32,7 +32,7 @@ Note: This guide is currently work in progress.
 
 
 ## GraphQL 
-- [GraphQL Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
+- [Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
 
 ## JavaScript Security
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
