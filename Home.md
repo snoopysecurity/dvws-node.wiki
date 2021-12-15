@@ -35,6 +35,7 @@ Note: This guide is currently work in progress.
 - [Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
 - [Introspection Enabled](https://github.com/snoopysecurity/dvws-node/wiki/Introspection-Enabled)
 - [GraphQL Access Control Issues](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Access-Control-Issues)
+- [GraphQL Batching Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Batching-Brute-Force)
 
 ## JavaScript Security
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
