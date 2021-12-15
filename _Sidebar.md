@@ -23,6 +23,9 @@
 - [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
 - [Unsafe Deserialization](https://github.com/snoopysecurity/dvws-node/wiki/Unsafe-Deserialization)
 - [Sensitive Data Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Sensitive-Data-Exposure)
+- [Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
+- [Introspection Enabled](https://github.com/snoopysecurity/dvws-node/wiki/Introspection-Enabled)
+- [GraphQL Access Control Issues](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Access-Control-Issues)
 
 ## FAQ
 
