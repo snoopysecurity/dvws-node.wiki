@@ -6,8 +6,6 @@ Access Control issues can exist in Graphql
 ### Technical Details
 
 1)
-
-
 The following query can be used to search for users that exist in DVWS
 
 ```
@@ -73,8 +71,30 @@ Response:
 }
 
 ```
-
 2)
+
+Any authenticated user can use the `readNote` query to read all notes stored within DVWS
+
+```
+query {
+	readNote(name:"test"){
+		id,
+    name,
+    body,
+    created_date,
+    user,
+    type,
+    no
+  
+  
+}
+}
+```
+
+
+
+
+3)
 
 `updateUserUploadFile` mutation query designed for administrators of DVWS can be used by any authenticated user to create arbitrary files on the system.
 
