@@ -31,6 +31,9 @@ Note: This guide is currently work in progress.
 - [Sensitive Data Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Sensitive-Data-Exposure)
 
 
+## GraphQL 
+- [GraphQL Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
+
 ## JavaScript Security
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
 - [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
