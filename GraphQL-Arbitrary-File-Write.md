@@ -1,6 +1,6 @@
 ### Introduction
 
-Arbitrary File Writel allows attackers to traverse the file system to access files or directories that are outside of the restricted directory and write to files.
+Arbitrary File Write allows attackers to traverse the file system to access files or directories that are outside of the restricted directory and write to files.
 
 
 ### Technical Details
@@ -35,3 +35,4 @@ Connection: close
 ```
 
 ### References
+
