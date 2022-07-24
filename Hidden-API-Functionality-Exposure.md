@@ -22,3 +22,16 @@ Connection: close
 
 
 ```
+
+The GET request to `/api/v2/users` also wont be seen during normal workflow of the application
+
+```
+GET /api/v2/users HTTP/1.1
+Host: dvws.local
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0
+Accept: application/json; charset=utf-8
+Accept-Language: en-GB,en;q=0.5
+Accept-Encoding: gzip, deflate
+Referer: http://dvws.local/api-docs/
+Connection: close
+```
