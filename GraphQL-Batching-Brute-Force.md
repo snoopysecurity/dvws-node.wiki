@@ -43,5 +43,7 @@ Result:
 
 ### References
 
+
 * https://lab.wallarm.com/graphql-batching-attack/
 * https://blog.assetnote.io/2021/08/29/exploiting-graphql/
+* https://www.whiteoaksecurity.com/blog/graphql-batching-attacks-turbo-intruder/
