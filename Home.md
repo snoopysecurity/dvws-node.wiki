@@ -40,3 +40,4 @@ Note: This guide is currently work in progress.
 ## JavaScript Security
 - [Insecure PostMessage Configuration](https://github.com/snoopysecurity/dvws-node/wiki/Insecure-PostMessage-Configuration)
 - [Prototype Pollution](https://github.com/snoopysecurity/dvws-node/wiki/Prototype-Pollution)
+- [Client Side Template Injection](https://github.com/snoopysecurity/dvws-node/wiki/Client-Side-Template-Injection-(CSTI))
