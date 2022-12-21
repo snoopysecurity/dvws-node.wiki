@@ -27,6 +27,7 @@
 - [Introspection Enabled](https://github.com/snoopysecurity/dvws-node/wiki/Introspection-Enabled)
 - [GraphQL Access Control Issues](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Access-Control-Issues)
 - [GraphQL Batching Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Batching-Brute-Force)
+- [Client Side Template Injection](https://github.com/snoopysecurity/dvws-node/wiki/Client-Side-Template-Injection-(CSTI))
 
 ## FAQ
 
