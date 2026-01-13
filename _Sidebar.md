@@ -29,8 +29,8 @@
 - [GraphQL Batching Brute Force](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Batching-Brute-Force)
 - [API Endpoint Brute Forcing](https://github.com/snoopysecurity/dvws-node/wiki/API-Endpoint-Brute-Forcing)
 - [CRLF Injection](https://github.com/snoopysecurity/dvws-node/wiki/CRLF-Injection)
+- [XML Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-Injection)
 - [Client Side Template Injection](https://github.com/snoopysecurity/dvws-node/wiki/Client-Side-Template-Injection-(CSTI))
-
 
 
 
