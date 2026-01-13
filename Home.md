@@ -29,7 +29,13 @@ Note: This guide is currently work in progress.
 - [Path Traversal](https://github.com/snoopysecurity/dvws-node/wiki/Path-Traversal)
 - [Unsafe Deserialization](https://github.com/snoopysecurity/dvws-node/wiki/Unsafe-Deserialization)
 - [Sensitive Data Exposure](https://github.com/snoopysecurity/dvws-node/wiki/Sensitive-Data-Exposure)
-
+- [API Endpoint Brute Forcing](https://github.com/snoopysecurity/dvws-node/wiki/API-Endpoint-Brute-Forcing)
+- [CRLF Injection](https://github.com/snoopysecurity/dvws-node/wiki/CRLF-Injection)
+- [XML Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-Injection)
+- [XML Bomb Denial‐of‐Service](https://github.com/snoopysecurity/dvws-node/wiki/XML-Bomb-Denial%E2%80%90of%E2%80%90Service)
+- [SOAP Injection](https://github.com/snoopysecurity/dvws-node/wiki/SOAP-Injection)
+- [JSON CSRF](https://github.com/snoopysecurity/dvws-node/wiki/JSON-CSRF)
+- [LDAP Injection](https://github.com/snoopysecurity/dvws-node/wiki/LDAP-Injection)
 
 ## GraphQL 
 - [Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
