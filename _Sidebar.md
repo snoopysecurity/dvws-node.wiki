@@ -32,6 +32,7 @@
 - [XML Injection](https://github.com/snoopysecurity/dvws-node/wiki/XML-Injection)
 - [XML Bomb Denial‐of‐Service](https://github.com/snoopysecurity/dvws-node/wiki/XML-Bomb-Denial%E2%80%90of%E2%80%90Service)
 - [SOAP Injection](https://github.com/snoopysecurity/dvws-node/wiki/SOAP-Injection)
+- [JSON CSRF](https://github.com/snoopysecurity/dvws-node/wiki/JSON-CSRF)
 - [Client Side Template Injection](https://github.com/snoopysecurity/dvws-node/wiki/Client-Side-Template-Injection-(CSTI))
 
 
