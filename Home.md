@@ -36,6 +36,7 @@ Note: This guide is currently work in progress.
 - [SOAP Injection](https://github.com/snoopysecurity/dvws-node/wiki/SOAP-Injection)
 - [JSON CSRF](https://github.com/snoopysecurity/dvws-node/wiki/JSON-CSRF)
 - [LDAP Injection](https://github.com/snoopysecurity/dvws-node/wiki/LDAP-Injection)
+- [Rate Limit Bypass](https://github.com/snoopysecurity/dvws-node/wiki/Rate-Limit-Bypass)
 
 ## GraphQL 
 - [Arbitrary File Write](https://github.com/snoopysecurity/dvws-node/wiki/GraphQL-Arbitrary-File-Write)
